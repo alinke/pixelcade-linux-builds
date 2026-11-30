@@ -2,7 +2,7 @@
   "latestFirmwareVersion": "7.8.7",
   "latestArtworkVersion": 66,
   "latestArtworkVersion1280": 61,
-  "betaFirmwareVersion": "8.1.1",
+  "betaFirmwareVersion": "8.1.2",
   "updateScriptVersion": 42,
   "releaseDate": "10-16-2026",
   "releaseNotes": "USB search fix for MP4s, full resolution downloads from Companion, can create aliases",
@@ -165,7 +165,8 @@
     "8.1.1 Your own LCD marquees on the computer running Pixelcade show on the LCD: LaunchBox and Arcade One marquee folders are found by themselves, plus your own folders and marquees downloaded from ScreenScraper (needs Pixelcade LED 8.1.1)",
     "8.1.1 Choose whether Pixelcade's artwork or your own comes first",
     "8.1.1 Large marquee collections (over 10,000) are looked up game by game, so the LCD starts faster and uses less memory",
-    "8.1.1 A marquee you replace on your computer shows the new version on the LCD"
+    "8.1.1 A marquee you replace on your computer shows the new version on the LCD",
+    "8.1.2 LCDs connected only by USB (no WiFi or Ethernet) can download updates again"
   ],
   "minimumRequiredVersion": "5.0.0"
 }
