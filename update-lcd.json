@@ -1,10 +1,10 @@
 {
-  "latestFirmwareVersion": "7.8.7",
+  "latestFirmwareVersion": "8.2.0",
   "latestArtworkVersion": 66,
   "latestArtworkVersion1280": 61,
   "betaFirmwareVersion": "8.1.2",
   "updateScriptVersion": 42,
-  "releaseDate": "10-16-2026",
+  "releaseDate": "12-04-2026",
   "releaseNotes": "USB search fix for MP4s, full resolution downloads from Companion, can create aliases",
   "releaseNotesList": [
     "7.1.5: The uploader in Companion now shows the progress and activity for each file",
@@ -44,7 +44,7 @@
     "7.2.8: Custom artwork upload works now from the Pixelcade Android app (requires versions 2.5+ of the app)",
     "7.2.8  Fixed bug with Playlist on dual Pixelcade LED and LCD setups where the LCD playlist was getting mutliple widget calls at the same time",
     "7.3.0  Add text param to /arcade handler, will scroll the game title or alt text if the dot matrix display is connected",
-    "7.3.0  Added ?nomini (don\u2019t send metadata to the pulse displays), ?clearmini (clear pulse dislays), and ?minilcdonly (show only on miniLCD only, not dot matrix or 7segment) options to /arcade handler",
+    "7.3.0  Added ?nomini (don’t send metadata to the pulse displays), ?clearmini (clear pulse dislays), and ?minilcdonly (show only on miniLCD only, not dot matrix or 7segment) options to /arcade handler",
     "7.3.1  New Widgets: Plex Now Playing, Yahoo Fantasy, Daily Horoscope, Commute Traffic (using google maps data source), Netflix Top 10, World Clock",
     "7.3.1  Added missing 1player and 2player marquees for LCD Only DOFLinx in game effects users",
     "7.3.1  Fixed bug Google Photos widget not always loading photos",
@@ -131,9 +131,7 @@
     "7.8.4  Various WiFi fixes for Gen4/Orange Pi Zero 3 based Pixelcade LCDs",
     "7.8.5  Fixed broken sports widget",
     "7.8.6  Added Glen's Retro Show FU cab branding",
-    "7.8.7  Speed improvements and goes to default marquee on front end exit. New Alt Marquees: turn on Show Alt Marquees in Settings > Artwork to use alternate marquees, browse them with Alt Marquees Only, and upload your own from Upload Artwork. Faster, more accurate artwork matching (names with (World)/(USA) etc. now match)"
-  ],
-  "betaReleaseNotes": [
+    "7.8.7  Speed improvements and goes to default marquee on front end exit. New Alt Marquees: turn on Show Alt Marquees in Settings > Artwork to use alternate marquees, browse them with Alt Marquees Only, and upload your own from Upload Artwork. Faster, more accurate artwork matching (names with (World)/(USA) etc. now match)",
     "7.8.8  Pixelcade LCD can now use the Internet and use artwork from your host arcade PC or Pi",
     "7.8.8  Companion: Improved UI with collapsible settings menu",
     "7.8.8  Artwork updates now download only the new or changed files, and Check & Repair fixes missing or outdated artwork without touching files you added",
@@ -153,7 +151,7 @@
     "7.8.20 A regular 1920 x 1080 monitor works as a marquee: the marquee strip can go at the top, middle or bottom of the screen (Screen Resolution > 1920 x 1080 Monitor or AtGames BitLCD)",
     "7.8.21 Yahoo Fantasy: while your matchup is live, only the live lineups card is shown (every player's points, both totals and your win probability)",
     "7.8.22 Single-board Pixelcade LCD: video marquees play on the board's video hardware, using about a third of the processor they did",
-    "7.8.22 Single-board Pixelcade LCD: the 180\u00b0 screen rotation (21\" and 28\" bars) is done by the board's graphics hardware, so tickers and videos run lighter",
+    "7.8.22 Single-board Pixelcade LCD: the 180° screen rotation (21\" and 28\" bars) is done by the board's graphics hardware, so tickers and videos run lighter",
     "7.8.22 Device Info has a copy button next to the hostname",
     "7.8.23 Updates: if you're on a beta, a Switch to Production button takes you back to the production release",
     "7.8.24 Log page: System Info (and Copy Log + Info) now shows the board, OS, uptime, temperature and memory, LCD HDMI Mode, where the internet comes from, the Artwork Library status and artwork shared from your computer",
@@ -166,7 +164,9 @@
     "8.1.1 Choose whether Pixelcade's artwork or your own comes first",
     "8.1.1 Large marquee collections (over 10,000) are looked up game by game, so the LCD starts faster and uses less memory",
     "8.1.1 A marquee you replace on your computer shows the new version on the LCD",
-    "8.1.2 LCDs connected only by USB (no WiFi or Ethernet) can download updates again"
+    "8.1.2 LCDs connected only by USB (no WiFi or Ethernet) can download updates again",
+    "8.2.0  Version number now matches Pixelcade LED 8.2.0; includes everything from 7.8.8 through 8.1.2"
   ],
+  "betaReleaseNotes": [],
   "minimumRequiredVersion": "5.0.0"
 }
