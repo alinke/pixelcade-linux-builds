@@ -191,9 +191,10 @@
     ]
   },
   "beta": {
-    "version": "8.1.2",
+    "version": "8.1.14",
     "artworkUpdate": true,
     "releaseNotes": [
+      "8.1.14 LEDBlinky front end exit: with the Marquee image option, the exit text now scrolls and your console/marquee image stays on (8.1.2 flashed it and went back to the Pixelcade logo)",
       "8.1.2 LEDBlinky front end exit: the LED marquee shows the exit text (Thanks for Playing) again, then the Pixelcade logo (8.1.1 went straight to the logo)",
       "8.1.1 Pixelcade LCD: your own LCD marquees from LaunchBox and Arcade One folders are found by themselves, plus folders of your own, with Pixelcade's artwork or yours first (needs Pixelcade LCD 8.1.1)",
       "8.1.1 Find Missing LCD Marquees: scans your front end's games and downloads the missing LCD marquees from ScreenScraper",
