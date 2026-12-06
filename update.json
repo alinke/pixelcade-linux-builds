@@ -1,6 +1,6 @@
 {
   "production": {
-    "version": "8.2.0",
+    "version": "8.2.1",
     "artworkUpdate": true,
     "releaseNotes": [
       "7.1.1: Added YouTube Stats widget",
@@ -242,7 +242,9 @@
       "8.1.1 Find Missing LCD Marquees: scans your front end's games and downloads the missing LCD marquees from ScreenScraper",
       "8.1.1 Pixelcade LCD: your own LCD marquees from LaunchBox and Arcade One folders are found by themselves, plus folders of your own, with Pixelcade's artwork or yours first (needs Pixelcade LCD 8.1.1)",
       "8.1.2 LEDBlinky front end exit: the LED marquee shows the exit text (Thanks for Playing) again, then the Pixelcade logo (8.1.1 went straight to the logo)",
-      "8.1.4 LEDBlinky front end exit: with the Marquee image option, the exit text now scrolls and your console/marquee image stays on (8.1.2 flashed it and went back to the Pixelcade logo)"
+      "8.1.4 LEDBlinky front end exit: with the Marquee image option, the exit text now scrolls and your console/marquee image stays on (8.1.2 flashed it and went back to the Pixelcade logo)",
+      "8.2.1 Pixelcade LCD: turning LCD HDMI Mode off now finds your USB or network LCD again (it got no marquees until Pixelcade was restarted)",
+      "8.2.1 Attract Mode: if the Pixelcade LCD restarts during attract mode (for example after an LCD update), its slideshow starts again instead of staying on the Pixelcade logo"
     ]
   },
   "beta": {
