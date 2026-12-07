@@ -1,10 +1,10 @@
 {
-  "latestFirmwareVersion": "8.2.1",
+  "latestFirmwareVersion": "8.2.2",
   "latestArtworkVersion": 67,
   "latestArtworkVersion1280": 62,
   "betaFirmwareVersion": "8.1.2",
   "updateScriptVersion": 42,
-  "releaseDate": "12-05-2026",
+  "releaseDate": "12-07-2026",
   "releaseNotes": "USB search fix for MP4s, full resolution downloads from Companion, can create aliases",
   "releaseNotesList": [
     "7.1.5: The uploader in Companion now shows the progress and activity for each file",
