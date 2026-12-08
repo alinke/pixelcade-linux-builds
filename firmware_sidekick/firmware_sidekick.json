@@ -2,8 +2,9 @@
   "production": {
     "major": 1,
     "minor": 0,
-    "patch": 40,
+    "patch": 41,
     "releaseNotes": [
+      "New: support for the newest 10.1\" Guition display -- the label on the back says SKU 10153001-V3 (it has a newer ESP32-P4 chip revision and showed a black screen with the other 10.1\" Guition firmware). On the web flasher, pick the 10.1\" Guition V3 option (needs Pixelcade 8.2.3 or newer to select it). No changes for other displays.",
       "New: support for the LilyGO T-Display-S3-Long, a 640x180 bar display with touch. Needs Pixelcade 8.0.17 or newer to select it. No changes for other displays.",
       "New: support for the Waveshare ESP32-S3-Touch-LCD-3.49 V2, a 640x172 bar display with touch and sound (plug a small speaker into its 2-pin connector). Needs Pixelcade 8.0.14 or newer to select it. No changes for other displays.",
       "New: support for the older 10.1\" Guition panel -- the label on the back says SKU 10153001, without \"-V2\". Those boards showed a black screen before; on the web flasher, pick the 10.1\" Guition option for labels without \"-V2\" (needs Pixelcade 8.0.10 or newer). No changes for other displays.",
@@ -54,7 +55,7 @@
     ],
     "boards": {
       "esp32-oled": {
-        "changedIn": "1.0.40"
+        "changedIn": "1.0.41"
       },
       "esp32-7-elecrow": {
         "changedIn": "1.0.36"
@@ -69,7 +70,7 @@
         "changedIn": "1.0.36"
       },
       "esp32-5-elecrow-advance-v1-1": {
-        "changedIn": "1.0.36"
+        "changedIn": "1.0.41"
       },
       "esp32-2": {
         "changedIn": "1.0.36"
@@ -126,15 +127,19 @@
         "changedIn": "1.0.39"
       },
       "esp32-3-lilygo": {
-        "changedIn": "1.0.40"
+        "changedIn": "1.0.41"
+      },
+      "esp32-10-guition-v3": {
+        "changedIn": "1.0.41"
       }
     }
   },
   "beta": {
     "major": 1,
     "minor": 0,
-    "patch": 40,
+    "patch": 41,
     "releaseNotes": [
+      "New: support for the newest 10.1\" Guition display -- the label on the back says SKU 10153001-V3 (it has a newer ESP32-P4 chip revision and showed a black screen with the other 10.1\" Guition firmware). On the web flasher, pick the 10.1\" Guition V3 option (needs Pixelcade 8.2.3 or newer to select it). No changes for other displays.",
       "New: support for the LilyGO T-Display-S3-Long, a 640x180 bar display with touch. Needs Pixelcade 8.0.17 or newer to select it. No changes for other displays.",
       "New: support for the Waveshare ESP32-S3-Touch-LCD-3.49 V2, a 640x172 bar display with touch and sound (plug a small speaker into its 2-pin connector). Needs Pixelcade 8.0.14 or newer to select it. No changes for other displays.",
       "New: support for the older 10.1\" Guition panel -- the label on the back says SKU 10153001, without \"-V2\". Those boards showed a black screen before; on the web flasher, pick the 10.1\" Guition option for labels without \"-V2\" (needs Pixelcade 8.0.10 or newer). No changes for other displays.",
