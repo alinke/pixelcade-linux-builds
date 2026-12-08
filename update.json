@@ -248,9 +248,12 @@
     ]
   },
   "beta": {
-    "version": "8.2.3",
+    "version": "8.2.4",
     "artworkUpdate": true,
     "releaseNotes": [
+      "8.2.4 DOFLinx scores: changing the Default Score Display (Settings, Additional Displays) now takes effect right away; before, scores could stay on the 8x32 center matrix until Pixelcade restarted",
+      "8.2.4 Companion: Apply changes no longer reconnects a working LED board (on Windows it sometimes failed with \"Device not connected\" and the change didn't apply); a real reconnect now retries",
+      "8.2.4 Companion: notes that with the Default Score Display on the 8x32 Matrix, DOFLinx scores replace the center matrix's effects during games",
       "8.2.3 Sidekick: support for the newest 10.1\" Guition display (label SKU 10153001-V3, new ESP32-P4 chip revision); flash it from the web flasher or pick it in Companion",
       "8.2.2 React to Sound: the LED strips and matrices react to the game's sound while you play (pulses on beats, shockwaves on the biggest hits), on Windows and Linux including Batocera. Off by default: turn it on in the Pixelcade Pulse tab",
       "8.2.2 React to Sound: games with DOFLinx or MESH LED strip effects keep them; the center 8x8 or 8x32 matrix reacts along with the strips",
