@@ -183,7 +183,7 @@
     ],
     "boards": {
       "esp32-oled": {
-        "changedIn": "1.0.40"
+        "changedIn": "1.0.41"
       },
       "esp32-7-elecrow": {
         "changedIn": "1.0.36"
@@ -198,7 +198,7 @@
         "changedIn": "1.0.36"
       },
       "esp32-5-elecrow-advance-v1-1": {
-        "changedIn": "1.0.36"
+        "changedIn": "1.0.41"
       },
       "esp32-2": {
         "changedIn": "1.0.36"
@@ -255,7 +255,10 @@
         "changedIn": "1.0.39"
       },
       "esp32-3-lilygo": {
-        "changedIn": "1.0.40"
+        "changedIn": "1.0.41"
+      },
+      "esp32-10-guition-v3": {
+        "changedIn": "1.0.41"
       }
     }
   },
