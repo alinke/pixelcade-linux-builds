@@ -248,9 +248,10 @@
     ]
   },
   "beta": {
-    "version": "8.2.2",
+    "version": "8.2.3",
     "artworkUpdate": true,
     "releaseNotes": [
+      "8.2.3 Sidekick: support for the newest 10.1\" Guition display (label SKU 10153001-V3, new ESP32-P4 chip revision); flash it from the web flasher or pick it in Companion",
       "8.2.2 React to Sound: the LED strips and matrices react to the game's sound while you play (pulses on beats, shockwaves on the biggest hits), on Windows and Linux including Batocera. Off by default: turn it on in the Pixelcade Pulse tab",
       "8.2.2 React to Sound: games with DOFLinx or MESH LED strip effects keep them; the center 8x8 or 8x32 matrix reacts along with the strips",
       "8.2.2 Phone app: a Pixelcade LCD connected over USB that's also on WiFi now shows on the same card as its arcade computer",
