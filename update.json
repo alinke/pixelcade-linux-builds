@@ -248,9 +248,11 @@
     ]
   },
   "beta": {
-    "version": "8.2.4",
+    "version": "8.2.5",
     "artworkUpdate": true,
     "releaseNotes": [
+      "8.2.5 DOFLinx scores: new Default Score Display option None keeps the center matrix for DOFLinx's effects; scores no longer move to the 8x32 center matrix on their own when the chosen display (7 Segment, Dot Matrix) is turned off",
+      "8.2.5 Companion: Default Score Display only offers displays that are turned on and shows the one actually in use; DOFLinx's Default score option is now called Same as Default Score Display",
       "8.2.4 DOFLinx scores: changing the Default Score Display (Settings, Additional Displays) now takes effect right away; before, scores could stay on the 8x32 center matrix until Pixelcade restarted",
       "8.2.4 Companion: Apply changes no longer reconnects a working LED board (on Windows it sometimes failed with \"Device not connected\" and the change didn't apply); a real reconnect now retries",
       "8.2.4 Companion: notes that with the Default Score Display on the 8x32 Matrix, DOFLinx scores replace the center matrix's effects during games",
