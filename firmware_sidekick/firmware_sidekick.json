@@ -2,8 +2,9 @@
   "production": {
     "major": 1,
     "minor": 0,
-    "patch": 41,
+    "patch": 42,
     "releaseNotes": [
+      "Fix: the LilyGO T-Display-S3-Long bar display could stay black (backlight on) after being unplugged for a while -- it now comes on by itself within about 20 seconds. No changes for other displays.",
       "New: support for the newest 10.1\" Guition display -- the label on the back says SKU 10153001-V3 (it has a newer ESP32-P4 chip revision and showed a black screen with the other 10.1\" Guition firmware). On the web flasher, pick the 10.1\" Guition V3 option (needs Pixelcade 8.2.3 or newer to select it). No changes for other displays.",
       "New: support for the LilyGO T-Display-S3-Long, a 640x180 bar display with touch. Needs Pixelcade 8.0.17 or newer to select it. No changes for other displays.",
       "New: support for the Waveshare ESP32-S3-Touch-LCD-3.49 V2, a 640x172 bar display with touch and sound (plug a small speaker into its 2-pin connector). Needs Pixelcade 8.0.14 or newer to select it. No changes for other displays.",
@@ -127,7 +128,7 @@
         "changedIn": "1.0.39"
       },
       "esp32-3-lilygo": {
-        "changedIn": "1.0.41"
+        "changedIn": "1.0.42"
       },
       "esp32-10-guition-v3": {
         "changedIn": "1.0.41"
@@ -137,8 +138,9 @@
   "beta": {
     "major": 1,
     "minor": 0,
-    "patch": 41,
+    "patch": 42,
     "releaseNotes": [
+      "Fix: the LilyGO T-Display-S3-Long bar display could stay black (backlight on) after being unplugged for a while -- it now comes on by itself within about 20 seconds. No changes for other displays.",
       "New: support for the newest 10.1\" Guition display -- the label on the back says SKU 10153001-V3 (it has a newer ESP32-P4 chip revision and showed a black screen with the other 10.1\" Guition firmware). On the web flasher, pick the 10.1\" Guition V3 option (needs Pixelcade 8.2.3 or newer to select it). No changes for other displays.",
       "New: support for the LilyGO T-Display-S3-Long, a 640x180 bar display with touch. Needs Pixelcade 8.0.17 or newer to select it. No changes for other displays.",
       "New: support for the Waveshare ESP32-S3-Touch-LCD-3.49 V2, a 640x172 bar display with touch and sound (plug a small speaker into its 2-pin connector). Needs Pixelcade 8.0.14 or newer to select it. No changes for other displays.",
