@@ -248,9 +248,15 @@
     ]
   },
   "beta": {
-    "version": "8.2.5",
+    "version": "8.2.6",
     "artworkUpdate": true,
     "releaseNotes": [
+      "8.2.6 Marquee React to Sound (new, off by default; Settings, General): the LED marquee reacts to the sound this computer plays, no LED strips needed. In games and in the menus each: Over the logo (shake, beat pulse, sparkles, logo bounce, edge glow, spectrum bar, shockwave, with an optional bars/starfield/fire background behind the logo) or Full screen (spectrum, light organ, waterfall, oscilloscope, particles). Still marquee images only; the artwork comes back when the sound stops",
+      "8.2.6 React to Sound: new Sensitivity slider (1-10, 5 as before): higher reacts to sound turned well down, lower stops loud sound keeping the strips at full",
+      "8.2.6 React to Sound (Linux): changing the sound output (e.g. Batocera's audio device) no longer stops the reaction; pixelweb follows the new default output",
+      "8.2.6 Pixelcade Pulse: an 8x8 center or side matrix on the Graphic Equalizer now shows all four bars (the right two never lit)",
+      "8.2.6 The Now Playing scroll at a game's start no longer slows down while the in-game strip effects run",
+      "8.2.6 Fix: after a firmware update or replug moved the board to another USB port, the marquee could stay disconnected until Pixelcade restarted",
       "8.2.5 DOFLinx scores: new Default Score Display option None keeps the center matrix for DOFLinx's effects; scores no longer move to the 8x32 center matrix on their own when the chosen display (7 Segment, Dot Matrix) is turned off",
       "8.2.5 Companion: Default Score Display only offers displays that are turned on and shows the one actually in use; DOFLinx's Default score option is now called Same as Default Score Display",
       "8.2.4 DOFLinx scores: changing the Default Score Display (Settings, Additional Displays) now takes effect right away; before, scores could stay on the 8x32 center matrix until Pixelcade restarted",
