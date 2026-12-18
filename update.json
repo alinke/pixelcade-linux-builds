@@ -248,9 +248,14 @@
     ]
   },
   "beta": {
-    "version": "8.2.6",
+    "version": "8.2.7",
     "artworkUpdate": true,
     "releaseNotes": [
+      "8.2.7 Arcade One (ArcFlow) front end: found automatically at D:\\ArcFlow, or set its folder on the Front End Setup page; the existing Arcade One entry is now Arcade One (HyperSpin)",
+      "8.2.7 Pixelcade LCD: ArcFlow's marquees (W:\\_Marquees) are used with Use my front end's marquees; set the folder by hand in Pixelcade LCD > Local LCD Artwork if it's elsewhere",
+      "8.2.7 Pixelcade LCD: up to 10 artwork folders of your own (was 3), no duplicates, and a Search Order list to choose which folder wins",
+      "8.2.7 Artwork Download Location (Update page and Local LCD Artwork): download the LCD Artwork Library and Sidekick artwork to another drive (X:\\pixelcadeartwork), with an option to move what's already downloaded after a free-space check",
+      "8.2.7 API: /info adds lcdCoreArtwork, lcdFrontEndArtwork, lcdAltArtwork, lcdArtworkOrder; new /lcd/artwork, /frontend/arcflow and /artwork/location endpoints (see the API docs)",
       "8.2.6 Marquee React to Sound (new, off by default; Settings, General): the LED marquee reacts to the sound this computer plays, no LED strips needed. In games and in the menus each: Over the logo (shake, beat pulse, sparkles, logo bounce, edge glow, spectrum bar, shockwave, with an optional bars/starfield/fire background behind the logo) or Full screen (spectrum, light organ, waterfall, oscilloscope, particles). Still marquee images only; the artwork comes back when the sound stops",
       "8.2.6 React to Sound: new Sensitivity slider (1-10, 5 as before): higher reacts to sound turned well down, lower stops loud sound keeping the strips at full",
       "8.2.6 React to Sound (Linux): changing the sound output (e.g. Batocera's audio device) no longer stops the reaction; pixelweb follows the new default output",
