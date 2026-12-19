@@ -248,9 +248,14 @@
     ]
   },
   "beta": {
-    "version": "8.2.7",
+    "version": "8.2.8",
     "artworkUpdate": true,
     "releaseNotes": [
+      "8.2.8 Pixelcade LCD: a front end's own marquee folders (ArcFlow, Arcade One, LaunchBox) are matched by the system name the front end sends, so folders that are one console in Pixelcade (Sega Genesis / Sega Mega Drive) each show their own marquee; needs LCD software 8.2.8",
+      "8.2.8 API: /arcade/stream and /console/stream take lcdsystem= to name the front end folder the LCD uses when the LED's console is different",
+      "8.2.8 Swap blue and green (V1 LED boards) can be set with /settings?key=swapBlueGreen and is shown in /info, applied at once",
+      "8.2.8 Arcade One (ArcFlow): Front End Setup shows whether ArcFlow starts Pixelcade and DOFLinx, and the setup wizard no longer adds Windows startup shortcuts ArcFlow replaces; ArcFlow needs no LEDBlinky",
+      "8.2.8 Pixelcade LCD: the artwork folders are listed before an LCD is paired; removing the last folder turns local storage off again; folders starting with _ in a marquee folder are ignored",
       "8.2.7 Arcade One (ArcFlow) front end: found automatically at D:\\ArcFlow, or set its folder on the Front End Setup page; the existing Arcade One entry is now Arcade One (HyperSpin)",
       "8.2.7 Pixelcade LCD: ArcFlow's marquees (W:\\_Marquees) are used with Use my front end's marquees; set the folder by hand in Pixelcade LCD > Local LCD Artwork if it's elsewhere",
       "8.2.7 Pixelcade LCD: up to 10 artwork folders of your own (was 3), no duplicates, and a Search Order list to choose which folder wins",
