@@ -2,7 +2,7 @@
   "latestFirmwareVersion": "8.2.2",
   "latestArtworkVersion": 67,
   "latestArtworkVersion1280": 62,
-  "betaFirmwareVersion": "8.1.2",
+  "betaFirmwareVersion": "8.2.8",
   "updateScriptVersion": 42,
   "releaseDate": "12-07-2026",
   "releaseNotes": "USB search fix for MP4s, full resolution downloads from Companion, can create aliases",
