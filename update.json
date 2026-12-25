@@ -248,9 +248,13 @@
     ]
   },
   "beta": {
-    "version": "8.2.8",
+    "version": "8.2.9",
     "artworkUpdate": true,
     "releaseNotes": [
+      "8.2.9 Widgets: new ListenBrainz Now Playing widget, free with no API key or login: enter your ListenBrainz username and it shows the playing track with album art on the LED marquee, Pulse sub-displays and Sidekick (plays reach ListenBrainz from a scrobbler such as the Web Scrobbler browser extension)",
+      "8.2.9 Widgets: Last.fm and Spotify Now Playing are hidden because both now require paid API access; the Companion shows ListenBrainz instead",
+      "8.2.9 Front end setup: ES-DE (EmulationStation Desktop Edition) can be set up from the Front End Setup tab on Windows",
+      "8.2.9 Pixelcade LCD: ListenBrainz Now Playing with album art, genres, release year and a progress bar; needs LCD software 8.2.9",
       "8.2.8 Pixelcade LCD: a front end's own marquee folders (ArcFlow, Arcade One, LaunchBox) are matched by the system name the front end sends, so folders that are one console in Pixelcade (Sega Genesis / Sega Mega Drive) each show their own marquee; needs LCD software 8.2.8",
       "8.2.8 API: /arcade/stream and /console/stream take lcdsystem= to name the front end folder the LCD uses when the LED's console is different",
       "8.2.8 Swap blue and green (V1 LED boards) can be set with /settings?key=swapBlueGreen and is shown in /info, applied at once",
