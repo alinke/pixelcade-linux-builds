@@ -2,7 +2,7 @@
   "latestFirmwareVersion": "8.2.2",
   "latestArtworkVersion": 67,
   "latestArtworkVersion1280": 62,
-  "betaFirmwareVersion": "8.2.8",
+  "betaFirmwareVersion": "8.2.9",
   "updateScriptVersion": 42,
   "releaseDate": "12-07-2026",
   "releaseNotes": "USB search fix for MP4s, full resolution downloads from Companion, can create aliases",
@@ -170,6 +170,16 @@
     "8.2.1 Console marquees follow your theme on boards with a microSD card or USB drive holding the artwork (some consoles showed older artwork in every theme)",
     "8.2.1 Updates no longer offer a beta that's older than the version you have"
   ],
-  "betaReleaseNotes": [],
+  "betaReleaseNotes": [
+    "8.2.9: New ListenBrainz Now Playing widget (free, no API key): shows the playing track with album art, genres, release year and a progress bar. Enter your ListenBrainz username in Widget Settings",
+    "8.2.9: Last.fm and Spotify Now Playing are hidden because both now need paid API access",
+    "8.2.3: Uploads go to the microSD card or USB drive only when it's really mounted, and say so clearly when nothing is",
+    "8.2.3: Deleting an upload that hid a library marquee brings the library's copy back",
+    "8.2.3: Software updates now roll back automatically if the new version doesn't start",
+    "8.2.3: A power cut during an artwork library download no longer leaves a broken file",
+    "8.2.3: Formatting a card now clears an old bootable image that could hijack boot",
+    "8.2.8: Front end folders (ArcFlow, Arcade One, LaunchBox) can each show their own marquee, even when several map to one console",
+    "8.2.8: The Update page reloads after new software installs so you see the new version right away"
+  ],
   "minimumRequiredVersion": "5.0.0"
 }
