@@ -2,7 +2,7 @@
   "latestFirmwareVersion": "8.2.2",
   "latestArtworkVersion": 67,
   "latestArtworkVersion1280": 62,
-  "betaFirmwareVersion": "8.2.9",
+  "betaFirmwareVersion": "8.3.0",
   "updateScriptVersion": 42,
   "releaseDate": "12-07-2026",
   "releaseNotes": "USB search fix for MP4s, full resolution downloads from Companion, can create aliases",
@@ -171,8 +171,9 @@
     "8.2.1 Updates no longer offer a beta that's older than the version you have"
   ],
   "betaReleaseNotes": [
+    "8.3.0: The startup logo on the new single-board Pixelcade LCDs shows smooth color gradients instead of visible bands",
     "8.2.9: New ListenBrainz Now Playing widget (free, no API key): shows the playing track with album art, genres, release year and a progress bar. Enter your ListenBrainz username in Widget Settings",
-    "8.2.9: Last.fm and Spotify Now Playing are hidden because both now need paid API access",
+    "8.2.9: Last.fm and Spotify Now Playing are hidden because both no longer work",
     "8.2.3: Uploads go to the microSD card or USB drive only when it's really mounted, and say so clearly when nothing is",
     "8.2.3: Deleting an upload that hid a library marquee brings the library's copy back",
     "8.2.3: Software updates now roll back automatically if the new version doesn't start",
