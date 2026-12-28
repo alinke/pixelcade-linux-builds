@@ -2,7 +2,7 @@
   "latestFirmwareVersion": "8.2.2",
   "latestArtworkVersion": 68,
   "latestArtworkVersion1280": 63,
-  "betaFirmwareVersion": "8.3.1",
+  "betaFirmwareVersion": "8.3.2",
   "updateScriptVersion": 42,
   "releaseDate": "12-07-2026",
   "releaseNotes": "USB search fix for MP4s, full resolution downloads from Companion, can create aliases",
@@ -171,6 +171,8 @@
     "8.2.1 Updates no longer offer a beta that's older than the version you have"
   ],
   "betaReleaseNotes": [
+    "8.3.2: Removed the \"Waiting for your arcade device\" screen added in 8.3.1",
+    "8.3.2: On Batocera with DOFLinx, the marquee can now stay up while Batocera restarts: run the Pixelcade setup on Batocera again and choose DOFLinx",
     "8.3.1: LCDs plugged into an arcade device over USB show a \"Waiting for your arcade device\" screen while it restarts, instead of staying black",
     "8.3.1: Fixed new theme marquees (e.g. Ports, pygame, MSX and All Games in AI Synthwave) not being offered or not showing after an artwork update on LCDs with an artwork microSD card or USB drive",
     "8.3.0: The startup logo on the new single-board Pixelcade LCDs shows smooth color gradients instead of visible bands",
