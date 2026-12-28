@@ -5,10 +5,16 @@ case "$1" in
         /userdata/system/doflinx/doflinx.sh &
         ;;
     stop)
-        export DOTNET_SYSTEM_GLOBALIZATION_INVARIANT=1
-        cd /userdata/system/doflinx && ./DOFLinxMsg QUIT 2>/dev/null
-        sleep 2
-        killall DOFLinx 2>/dev/null
+        if [ "$RUNLEVEL" = "6" ] || [ "$RUNLEVEL" = "0" ]; then
+            # Restart (6) or shutdown (0): DOFLinx blanks the LCD when told to
+            # QUIT, so just end it and the last marquee stays up
+            killall -9 DOFLinx 2>/dev/null
+        else
+            export DOTNET_SYSTEM_GLOBALIZATION_INVARIANT=1
+            cd /userdata/system/doflinx && ./DOFLinxMsg QUIT 2>/dev/null
+            sleep 2
+            killall DOFLinx 2>/dev/null
+        fi
         ;;
     restart|reload)
         $0 stop
