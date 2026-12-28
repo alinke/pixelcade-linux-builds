@@ -1,5 +1,5 @@
 {
-  "latestFirmwareVersion": "8.3.2",
+  "latestFirmwareVersion": "8.3.3",
   "latestArtworkVersion": 68,
   "latestArtworkVersion1280": 63,
   "betaFirmwareVersion": "8.3.2",
@@ -7,6 +7,7 @@
   "releaseDate": "12-27-2026",
   "releaseNotes": "USB search fix for MP4s, full resolution downloads from Companion, can create aliases",
   "releaseNotesList": [
+    "8.3.3: New startup logo on the single-board Pixelcade LCDs: brighter colors and no visible bands",
     "8.3.2: Fixed new theme marquees (e.g. Ports, pygame, MSX and All Games) not being offered or not showing after an artwork update on LCDs with an artwork microSD card or USB drive",
     "8.3.2: New ListenBrainz Now Playing widget (free, no API key): shows the playing track with album art, genres, release year and a progress bar. Enter your ListenBrainz username in Widget Settings",
     "8.3.2: Last.fm and Spotify Now Playing are hidden because both no longer work",
