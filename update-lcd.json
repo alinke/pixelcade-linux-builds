@@ -8,7 +8,6 @@
   "releaseNotes": "USB search fix for MP4s, full resolution downloads from Companion, can create aliases",
   "releaseNotesList": [
     "8.3.2: Fixed new theme marquees (e.g. Ports, pygame, MSX and All Games) not being offered or not showing after an artwork update on LCDs with an artwork microSD card or USB drive",
-    "8.3.2: On Batocera with DOFLinx, the marquee can now stay up while Batocera restarts: run the Pixelcade setup on Batocera again and choose DOFLinx",
     "8.3.2: New ListenBrainz Now Playing widget (free, no API key): shows the playing track with album art, genres, release year and a progress bar. Enter your ListenBrainz username in Widget Settings",
     "8.3.2: Last.fm and Spotify Now Playing are hidden because both no longer work",
     "8.3.2: Front end folders (ArcFlow, Arcade One, LaunchBox) can each show their own marquee, even when several map to one console",
@@ -183,9 +182,6 @@
     "8.2.1 Updates no longer offer a beta that's older than the version you have"
   ],
   "betaReleaseNotes": [
-    "8.3.2: Removed the \"Waiting for your arcade device\" screen added in 8.3.1",
-    "8.3.2: On Batocera with DOFLinx, the marquee can now stay up while Batocera restarts: run the Pixelcade setup on Batocera again and choose DOFLinx",
-    "8.3.1: LCDs plugged into an arcade device over USB show a \"Waiting for your arcade device\" screen while it restarts, instead of staying black",
     "8.3.1: Fixed new theme marquees (e.g. Ports, pygame, MSX and All Games in AI Synthwave) not being offered or not showing after an artwork update on LCDs with an artwork microSD card or USB drive",
     "8.3.0: The startup logo on the new single-board Pixelcade LCDs shows smooth color gradients instead of visible bands",
     "8.2.9: New ListenBrainz Now Playing widget (free, no API key): shows the playing track with album art, genres, release year and a progress bar. Enter your ListenBrainz username in Widget Settings",
