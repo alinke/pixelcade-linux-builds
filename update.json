@@ -248,9 +248,14 @@
     ]
   },
   "beta": {
-    "version": "8.3.0",
+    "version": "8.3.1",
     "artworkUpdate": true,
     "releaseNotes": [
+      "8.3.1 AI Assistant (new, on the Companion home page): talk to your Pixelcade from the Claude, ChatGPT or Gemini desktop app. Ask why a marquee isn't changing, find missing artwork, design a marquee, set up Pulse, DOFLinx and smart lights, build an attract mode slideshow or check for updates. Local network only and off until you turn it on",
+      "8.3.1 AI Assistant: one-click Add to Claude and Add to ChatGPT, step-by-step Gemini setup, a list of every tool the assistant can use, and three levels of what it may do (look only, show things, fix and set up, with every change shown first and most can be undone). Technically an MCP server, so other MCP apps (Claude Code, Cursor, VS Code) can use it too",
+      "8.3.1 Developers: the AI Assistant can read the Pixelcade API reference to help write scripts and front end integrations",
+      "8.3.1 Smart Lights: Hue fast mode (Hue Entertainment API): pair again and pick an entertainment area to send colors to all its Hue lights at once, 25 times a second; with Animate on, the Hue lights play the Pulse animations too",
+      "8.3.1 Smart Lights: a light that's switched off no longer delays the others; it's skipped and tried again every 30 seconds",
       "8.3.0 Smart Lights (new, Settings > Smart Lights): Philips Hue, WiZ, Govee, WLED and Home Assistant room lights and GP2040-CE controller buttons take the color of the game's marquee, follow the front end while you browse, and pulse gold when you unlock an achievement",
       "8.3.0 Smart Lights: WLED strips, Govee TV light bars and GP2040-CE controllers play the game's Pulse animation instead of one color",
       "8.3.0 Smart Lights: a brightness slider and a Try button for each light, Govee light bar layouts (continuous, symmetric or mirrored), reverse direction for WLED strips, and two or more Hue lights can show the marquee's two colors, solid or slowly crossfading",
