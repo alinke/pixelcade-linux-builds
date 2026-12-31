@@ -248,9 +248,18 @@
     ]
   },
   "beta": {
-    "version": "8.3.2",
+    "version": "8.3.3",
     "artworkUpdate": true,
     "releaseNotes": [
+      "8.3.3 Smart Lights: each light has its own Mode: Animate (plays the game's effect) or One color (holds the marquee's color). It replaces the single Animate switch",
+      "8.3.3 Smart Lights: in Hue fast mode you can animate some lights and keep others on one color. Hue's two-color options are now one checkbox",
+      "8.3.3 Smart Lights: new guide on the General tab, \"Which lights work, and what to buy\"",
+      "8.3.3 Smart Lights: DOFLinx in-game effects now play on all your lights by default. This update turns them on once if they were off; you can turn them off again under In-game effects",
+      "8.3.3 Smart Lights: in new setups the lights go back to how they were when the arcade is idle, and stay that way through attract mode",
+      "8.3.3 Smart Lights: every Hue light shows the color of an in-game moment when two colors are on, and buttons are no longer cut off on phones",
+      "8.3.3 AI Assistant: separate tabs for Claude, ChatGPT and Gemini, sample Gemini prompts for console and game LCD marquees, and a smart lights guide that finds your lights and walks you through setup",
+      "8.3.3 Demo mode (pixelweb -demo, a simulator for computers with no Pixelcade): works on Windows, with the same license and 14-day trial as Pixelcade LCD HDMI Mode. Smart lights stay free",
+      "8.3.3 Pixelcade LCD HDMI Mode turns on by itself, with no license needed, for a display that identifies itself as \"Pixelcade LCD\"",
       "8.3.2 Smart Lights: new Smart Lights Only mode for computers with no Pixelcade LED, LCD or Sidekick, such as a pinball cabinet: set smartLightsOnly = true in pixelcade.ini or start pixelweb with -smartlightsonly. It doesn't look for hardware or open serial ports",
       "8.3.2 Smart Lights: the Govee H618C light strip plays the game's animation along its 30 segments instead of showing one color",
       "8.3.2 Smart Lights: Hue fast mode warns you when something else is using the entertainment area, and playing the game's animation on Hue lights is now smoother and off by default",
