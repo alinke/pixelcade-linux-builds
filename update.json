@@ -248,9 +248,16 @@
     ]
   },
   "beta": {
-    "version": "8.3.1",
+    "version": "8.3.2",
     "artworkUpdate": true,
     "releaseNotes": [
+      "8.3.2 Smart Lights: new Smart Lights Only mode for computers with no Pixelcade LED, LCD or Sidekick, such as a pinball cabinet: set smartLightsOnly = true in pixelcade.ini or start pixelweb with -smartlightsonly. It doesn't look for hardware or open serial ports",
+      "8.3.2 Smart Lights: the Govee H618C light strip plays the game's animation along its 30 segments instead of showing one color",
+      "8.3.2 Smart Lights: Hue fast mode warns you when something else is using the entertainment area, and playing the game's animation on Hue lights is now smoother and off by default",
+      "8.3.2 Developers: new API calls lights/set (hold a color or effect), lights/release and lights/status (which lights are in use and why); lights/event can play an effect without a color",
+      "8.3.2 Pulse: React to Sound pauses while another program is sending effects to the LED strips, and starts again 3 seconds after the last one",
+      "8.3.2 Developers: nostrip now works on all widgets, so they leave the LED strips alone",
+      "8.3.2 Windows: Pixelcade starts again after the computer was shut down hard or lost power",
       "8.3.1 AI Assistant (new, on the Companion home page): talk to your Pixelcade from the Claude, ChatGPT or Gemini desktop app. Ask why a marquee isn't changing, find missing artwork, design a marquee, set up Pulse, DOFLinx and smart lights, build an attract mode slideshow or check for updates. Local network only and off until you turn it on",
       "8.3.1 AI Assistant: one-click Add to Claude and Add to ChatGPT, step-by-step Gemini setup, a list of every tool the assistant can use, and three levels of what it may do (look only, show things, fix and set up, with every change shown first and most can be undone). Technically an MCP server, so other MCP apps (Claude Code, Cursor, VS Code) can use it too",
       "8.3.1 Developers: the AI Assistant can read the Pixelcade API reference to help write scripts and front end integrations",
