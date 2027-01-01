@@ -248,9 +248,17 @@
     ]
   },
   "beta": {
-    "version": "8.3.3",
+    "version": "8.3.4",
     "artworkUpdate": true,
     "releaseNotes": [
+      "8.3.4 Sidekick: fixed a slowdown where flashing messages on several Sidekicks (like INSERT COIN) could pile up when the hard drive was busy, until pixelweb stopped responding",
+      "8.3.4 React to Sound: no longer fights with MESH over the LED strips. MESH keeps them for as long as anything it lit is on, even a steady color",
+      "8.3.4 React to Sound: MESH is now detected on newer Windows 11 versions, so games with MESH effects are left to it",
+      "8.3.4 Smart Lights: Use the game's colors now uses up to four colors per game, and they drift slowly instead of flashing (Hue fast mode)",
+      "8.3.4 Smart Lights: a command sent straight to the lights now wins over copied Pulse effects, and re-sending the same game's marquee no longer cuts it short",
+      "8.3.4 Smart Lights: clearer Hue settings, showing which lights are in the entertainment area and which aren't",
+      "8.3.4 AI Assistant: use your own picture as a marquee, and choose the LCD's default marquee",
+      "8.3.4 API: add &nogif to ?return on /animation/overlay and /stats to go back to the game's still marquee instead of its animated one",
       "8.3.3 Smart Lights: each light has its own Mode: Animate (plays the game's effect) or One color (holds the marquee's color). It replaces the single Animate switch",
       "8.3.3 Smart Lights: in Hue fast mode you can animate some lights and keep others on one color. Hue's two-color options are now one checkbox",
       "8.3.3 Smart Lights: new guide on the General tab, \"Which lights work, and what to buy\"",
