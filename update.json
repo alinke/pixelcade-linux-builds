@@ -248,9 +248,15 @@
     ]
   },
   "beta": {
-    "version": "8.3.4",
+    "version": "8.3.5",
     "artworkUpdate": true,
     "releaseNotes": [
+      "8.3.5 Front End Setups: new HyperArcade section. Shows whether the HyperArcade system, Orbit FE and the HyperArcade LCD artwork were found, and can turn Pixelcade on in Orbit FE",
+      "8.3.5 LCD HDMI Mode: marquees on your computer (your own folders, HyperArcade, LaunchBox, Arcade One) now work even with the LCD Marquee switch off. Before, they were skipped",
+      "8.3.5 LCD HDMI Mode: new Local LCD Artwork tab in Settings > Pixelcade LCD, to add folders and choose whether your artwork or Pixelcade's comes first",
+      "8.3.5 License codes: a code now works in any \"Have a code?\" box and unlocks the product it is for. Before, an LCD HDMI Mode code typed on the Update page was refused",
+      "8.3.5 License codes: each try is written to the log with its result (only part of the code), to help with support",
+      "8.3.5 Smart Lights: each light's mode and brightness are now on one row on every tab, like Philips Hue",
       "8.3.4 Sidekick: fixed a slowdown where flashing messages on several Sidekicks (like INSERT COIN) could pile up when the hard drive was busy, until pixelweb stopped responding",
       "8.3.4 React to Sound: no longer fights with MESH over the LED strips. MESH keeps them for as long as anything it lit is on, even a steady color",
       "8.3.4 React to Sound: MESH is now detected on newer Windows 11 versions, so games with MESH effects are left to it",
